@@ -2,7 +2,7 @@
 
 The official website for **BrandPulse AI**, our final-year research project at the Sri Lanka Institute of Information Technology (SLIIT): a multilingual brand reputation management system for the banking domain that analyses customer feedback in **Sinhala, English and code-mixed text**.
 
-Live site: (https://azmarahrizvi.github.io/BrandPulseAI-Website/)
+**Live site:** [azmarahrizvi.github.io/BrandPulseAI-Website](https://azmarahrizvi.github.io/BrandPulseAI-Website/)
 ---
 
 ## What the website covers
