@@ -5,7 +5,7 @@ The official website for **BrandPulse AI**, our final-year research project at t
 **Live site:** [azmarahrizvi.github.io/BrandPulseAI-Website](https://azmarahrizvi.github.io/BrandPulseAI-Website/)
 ---
 
-## What the website covers
+## What the website covers ##
 
 | Section | What you'll find |
 | --- | --- |
